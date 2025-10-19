@@ -1,4 +1,99 @@
-# Getting Started with Create React App
+# Pokemon Library
+
+A small React + TypeScript project that displays Pokémon, characters and details,cards with Tailwind CSS styling, react-router navigation, and client state/query management.
+
+## Tech stack
+
+- React + TypeScript
+- Tailwind CSS
+- React Router
+- @tanstack/react-query
+- Zustand (state management)
+- Vite (dev server / build)
+
+## File structure
+
+```
+pokemon_library/
+├─ package.json
+├─ tailwind.config.js
+├─ postcss.config.cjs
+├─ vite.config.ts
+├─ README.md
+├─ public/
+│  └─ index.html
+└─ src/
+   ├─ main.tsx
+   ├─ App.tsx
+   ├─ index.css
+   ├─ api/
+   │  └─ pokemon_api.ts
+   ├─ components/
+   │  ├─ Card.tsx
+   │  ├─ PokemonCard.tsx
+   │  └─ ...other components
+   ├─ pages/
+   │  └─ Home.tsx
+   ├─ store/
+   │  └─ zustandStore.ts
+   └─ assets/
+      └─ ...images/static files
+```
+
+## Setup (macOS)
+
+### 0. Install Git
+
+Clone the repo (replace <repo-url>):
+
+```bash
+git clone <repo-url>
+cd pokemon_library
+```
+
+Or initialize a new git repo locally:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+```
+
+### 1. Install dependencies
+
+```bash
+cd /Users/habib/Documents/PersonalProject/MehrWerk_Homework/pokemon_library
+npm install
+# or
+yarn
+```
+
+### 2. Run the development server
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open the local URL shown in the terminal (usually http://localhost:3000).
+
+## Build & preview
+
+```bash
+npm run build
+npm run preview
+# or with yarn
+yarn build
+yarn preview
+```
+
+## Notes
+
+- Ensure Tailwind is imported in `src/main.tsx` or `src/index.css`.
+- If your project uses different scripts (create-react-app), adjust commands accordingly.
+
+Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
