@@ -41,6 +41,7 @@ function Card({ pokemonName, data }: CardProps) {
                 navigate(`/pokemon/${pokemonName}`);
                 storePokemon(data);
               }}
+              name="View Stats"
               className="pointer-events-auto w-full bg-white/10 border border-white/20 text-white py-2 rounded-full text-sm backdrop-blur-sm transition-transform duration-150 transform translate-y-1 group-hover:translate-y-0"
             >
               View Stats
