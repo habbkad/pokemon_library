@@ -2,22 +2,24 @@ import { apiRequest } from "./api";
 import { queryOptions } from "@tanstack/react-query";
 
 //get pokemon data first api
-export function getPokemons() {
+export function getPokemons(limit = 20, offset = 0) {
   return queryOptions({
-    queryKey: ["pokemon"],
+    queryKey: ["pokemon", limit, offset],
     queryFn: () =>
       apiRequest<any>("/", {
         method: "get",
+        params: { limit, offset },
       }),
   });
 }
 //get pokemon data first api
-export function getPokemonsSecondApi() {
+export function getPokemonsSecondApi(limit = 20, offset = 0) {
   return queryOptions({
-    queryKey: ["pokemon_two"],
+    queryKey: ["pokemon_two", limit, offset],
     queryFn: () =>
       apiRequest<any>("/", {
         method: "get",
+        params: { limit, offset },
       }),
   });
 }
