@@ -15,7 +15,11 @@ function Home() {
   const [sort, setSort] = useState("az");
   const [page, setPage] = useState(1);
   const offset = (page - 1) * pageSize;
-  const { data: pokemonData, isLoading, isError } = useQuery(getPokemons(pageSize, offset));
+  const {
+    data: pokemonData,
+    isLoading,
+    isError,
+  } = useQuery(getPokemons(pageSize, offset));
   const {
     data: pokemonData2,
     isLoading: loading2,
@@ -176,15 +180,21 @@ function Home() {
           <nav className="pagination" aria-label="Pokémon pages">
             <button
               type="button"
-              onClick={() => setPage((currentPage) => Math.max(1, currentPage - 1))}
+              onClick={() =>
+                setPage((currentPage) => Math.max(1, currentPage - 1))
+              }
               disabled={page === 1}
             >
               ← Previous
             </button>
-            <span>Page <strong>{page}</strong> of {totalPages}</span>
+            <span>
+              Page <strong>{page}</strong> of {totalPages}
+            </span>
             <button
               type="button"
-              onClick={() => setPage((currentPage) => Math.min(totalPages, currentPage + 1))}
+              onClick={() =>
+                setPage((currentPage) => Math.min(totalPages, currentPage + 1))
+              }
               disabled={page >= totalPages}
             >
               Next →
