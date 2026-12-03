@@ -9,7 +9,7 @@ A small React + TypeScript project that displays Pokémon, characters and detail
 - React Router
 - @tanstack/react-query
 - Zustand (state management)
-- Vite (dev server / build)
+
 
 ## File structure
 
